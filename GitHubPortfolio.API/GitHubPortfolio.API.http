@@ -1,0 +1,4 @@
+@GitHubPortfolio.API_HostAddress = http://localhost:5174
+
+GET http://localhost:5000/weatherforecast/
+Accept: application/json
